@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Brain</title>
+    <script type="importmap">
+    {
+      "imports": {
+        "three": "https://unpkg.com/three@0.160.0/build/three.module.js",
+        "three/addons/": "https://unpkg.com/three@0.160.0/examples/jsm/"
+      }
+    }
+  </script>
+</head>
+<body>
+    <div id="canvas"></div>
+
+    <div id="info">
+        <h2 id="title"></h2>
+        <p id="desc"></p>
+    </div>
+    <div id="support">Зажмите левую кнопку мыши для вращения, правую для перемещения, колесико для зума. <br>©Ruth Lilly Medical Library, IU School of Medicine</div>
+    <script type="module" src="script.js"></script>
+</body>
+</html>

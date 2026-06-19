@@ -1,0 +1,43 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    overflow: hidden;
+    background: black;
+}
+#canvas{
+    width: 100vw;
+    height: 100vh;
+}   
+#info{
+    width: 300px;
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    background: rgba(255, 255, 255, 0.1);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    color: white;
+    padding: 20px;
+    border-radius: 12px;
+    pointer-events: none;
+    transition: opacity 0.3s ease;
+    opacity: 0;
+}
+#info.active{
+    opacity: 1;
+}
+#info h2{
+    margin-top: 0;
+    color: #00ffcc;
+}
+#support{
+    position: absolute;
+    bottom: 20px;
+    left: 50%;
+    transform: translateX(-50%);
+    color: rgb(167, 167, 167);
+    font-size: 14px;
+    text-align: center;
+}
